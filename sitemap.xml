@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://eigenhost.com/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de" />
+</url>
+<url>
+<loc>https://eigenhost.com/de</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de" />
+</url>
+<url>
+<loc>https://eigenhost.com/assessment</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/assessment" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/assessment" />
+</url>
+<url>
+<loc>https://eigenhost.com/de/assessment</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/assessment" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/assessment" />
+</url>
+<url>
+<loc>https://eigenhost.com/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/contact" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/contact" />
+</url>
+<url>
+<loc>https://eigenhost.com/de/contact</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/contact" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/contact" />
+</url>
+<url>
+<loc>https://eigenhost.com/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/about" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/about" />
+</url>
+<url>
+<loc>https://eigenhost.com/de/about</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/about" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/about" />
+</url>
+<url>
+<loc>https://eigenhost.com/legal</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/legal" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/legal" />
+</url>
+<url>
+<loc>https://eigenhost.com/de/legal</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/legal" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/legal" />
+</url>
+<url>
+<loc>https://eigenhost.com/assessment/check</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/assessment/check" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/assessment/check" />
+</url>
+<url>
+<loc>https://eigenhost.com/de/assessment/check</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://eigenhost.com/assessment/check" />
+<xhtml:link rel="alternate" hreflang="de" href="https://eigenhost.com/de/assessment/check" />
+</url>
+</urlset>

@@ -1,0 +1,32 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/1ep-7362b-d5m.js"
+5:I[42834,["$4"],"default"]
+6:I[63849,["$4"],"default"]
+b:"/_next/static/chunks/2dj2lv19_esjm.js"
+c:"/_next/static/chunks/0d5ph4m-7ty_i.js"
+d:"/_next/static/chunks/3ghj5oplkx39j.js"
+e:I[36049,["$b","$c","$d"],""]
+f:I[52191,["$b","$c","$d"],"ContactForm"]
+10:I[56886,["$b","$c","$d"],"LanguageSwitch"]
+11:I[22801,["$b","$c","$d"],"ThemeToggle"]
+12:I[63427,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[63427,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[63427,["$4"],"$18"]
+1a:I[9664,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$","div",null,{"aria-hidden":true,"className":"field z-0"}],["$","div",null,{"className":"relative z-10 grid min-h-svh grid-rows-[auto_1fr_auto] p-inset","children":[["$","header",null,{"className":"sticky top-0 z-20 -mx-inset -mt-inset flex min-h-target items-center justify-between gap-gutter px-inset pt-inset","children":[["$","$Le",null,{"href":"/","aria-label":"Eigenhost, home","className":"group -m-1 inline-flex p-1 text-foreground","children":["$","svg",null,{"viewBox":"2.30 1.21 21.59 21.59","aria-hidden":true,"className":"size-logo transition-colors duration-(--duration-fast) ease-quiet group-hover:text-muted-foreground","fill":"currentColor","children":["$","path",null,{"d":"M2.50 3.80L11.43 1.21L12.16 3.27L3.23 5.86ZM12.57 1.21L21.50 3.80L22.23 5.86L13.30 3.27ZM3.67 7.19L12.60 4.60L13.15 6.66L4.22 9.25ZM13.74 4.60L22.67 7.19L23.22 9.25L14.29 6.66ZM4.48 10.58L13.41 7.99L13.62 10.05L4.69 12.64ZM14.55 7.99L23.48 10.58L23.69 12.64L14.76 10.05ZM4.69 13.97L13.62 11.38L13.41 13.43L4.48 16.02ZM14.76 11.38L23.69 13.97L23.48 16.02L14.55 13.43ZM4.22 17.35L13.15 14.76L12.60 16.82L3.67 19.41ZM14.29 14.76L23.22 17.35L22.67 19.41L13.74 16.82ZM3.23 20.74L12.16 18.15L11.43 20.21L2.50 22.80ZM13.30 18.15L22.23 20.74L21.50 22.80L12.57 20.21Z"}]}]}],["$","$Le",null,{"href":"/contact","className":"meta link-quiet inline-flex min-h-target items-center","children":"Contact us"}]]}],["$","main",null,{"className":"grid justify-items-center py-[calc(var(--spacing-inset)*2)]","children":["$","div",null,{"className":"flex w-full max-w-prose flex-col gap-stack","children":[["$","header",null,{"className":"flex flex-col gap-3","children":[["$","h1",null,{"className":"type-title text-balance","children":"Tell us about your team."}],["$","p",null,{"className":"text-muted-foreground text-pretty","children":"A few questions, so our first call starts with your situation, not ours. Only your name and work email are required."}]]}],["$","$Lf",null,{"lang":"en","email":"hi@eigenhost.com"}]]}]}],["$","footer",null,{"className":"sticky bottom-0 z-20 -mx-inset -mb-inset flex flex-wrap items-center justify-between gap-x-gutter gap-y-1 px-inset pb-inset bg-linear-to-t from-background from-65% to-transparent pt-[calc(var(--spacing-inset)*0.75)]","children":[["$","p",null,{"className":"meta","children":["© ",2026," ","Eigenhost"]}],["$","div",null,{"className":"-mr-[calc((var(--spacing-target)-var(--spacing-toggle))/2)] ml-auto flex items-center gap-[calc(var(--spacing-gutter)-var(--spacing))]","children":[["$","nav",null,{"aria-label":"Eigenhost","children":["$","ul",null,{"className":"flex gap-gutter","children":[["$","li","about",{"children":["$","$Le",null,{"href":"/about","className":"meta link-quiet aria-[current=page]:text-foreground","children":"About"}]}],["$","li","legal",{"children":["$","$Le",null,{"href":"/legal","className":"meta link-quiet aria-[current=page]:text-foreground","children":"Legal"}]}]]}]}],["$","$L10",null,{"current":"en","page":"contact","label":"Language"}],["$","$L11",null,{"label":"Dark mode"}]]}]]}]]}]],[["$","script","script-0",{"src":"/_next/static/chunks/2dj2lv19_esjm.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0d5ph4m-7ty_i.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3ghj5oplkx39j.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+2:[["children",{"s":"contact","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(en)","h":48,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f5f5f4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0c0a09","media":"(prefers-color-scheme: dark)"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact us — Eigenhost"}],["$","meta","1",{"name":"description","content":"A few questions, so our first call starts with your situation, not ours. Only your name and work email are required."}],["$","link","2",{"rel":"canonical","href":"https://eigenhost.com/contact"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://eigenhost.com/contact"}],["$","link","4",{"rel":"alternate","hrefLang":"de","href":"https://eigenhost.com/de/contact"}],["$","link","5",{"rel":"alternate","hrefLang":"x-default","href":"https://eigenhost.com/contact"}],["$","meta","6",{"property":"og:title","content":"Contact us — Eigenhost"}],["$","meta","7",{"property":"og:description","content":"A few questions, so our first call starts with your situation, not ours. Only your name and work email are required."}],["$","meta","8",{"property":"og:url","content":"https://eigenhost.com/contact"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Contact us — Eigenhost"}],["$","meta","11",{"name":"twitter:description","content":"A few questions, so our first call starts with your situation, not ours. Only your name and work email are required."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0d8b_3xj3k21w.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"r9Z-DYkV7NmwjCHJW1lgY"}
+14:null
+1c:true
+9:300
+9:C
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"
